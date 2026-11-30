@@ -25,7 +25,7 @@
 |---|---| 
 | Wíviam Eshley | 01751563 | 
 | Anna Luiza | 01747584 | 
-| _[Nome completo]_ | _[matrícula]_ | 
+| João Vitor Rodrigues da Silva | 01747616 | 
 | _[Nome completo]_ | _[matrícula]_ | 
 | _[Nome completo]_ | _[matrícula]_ | 
 | _[Nome completo]_ | _[matrícula]_ | 
