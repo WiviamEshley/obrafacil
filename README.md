@@ -138,7 +138,7 @@ Confira algumas das principais telas e funcionalidades desenvolvidas no ObraFác
 **Pré-requisito:** [Node.js](https://nodejs.org) 18 ou superior.
 
 ```bash
-git clone https://github.com/SEU-USUARIO/NOME-DO-REPOSITORIO.git
+git clone [https://github.com/WiviamEshley/obrafacil.git]
 cd NOME-DO-REPOSITORIO
 npm install
 npm start
