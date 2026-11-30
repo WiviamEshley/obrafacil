@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <title>ObraFácil | Entrar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/login.css" />
+</head>
+<body>
+  <main class="login">
+    <!-- Lado esquerdo -->
+    <section class="hero">
+      <div class="brand">
+        <div class="brand__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 10.5 12 3l9 7.5" />
+            <path d="M5 9.5V20a1 1 0 0 0 1 1h4v-6h4v6h4a1 1 0 0 0 1-1V9.5" />
+          </svg>
+        </div>
+        <div>
+          <h2 class="brand__name">ObraFácil</h2>
+          <span class="brand__tag">GESTÃO PÚBLICA</span>
+        </div>
+      </div>
+
+      <div class="hero__text">
+        <p>Acompanhe.</p>
+        <p>Gerencie.</p>
+        <p class="hero__highlight">Transparência para todos.</p>
+        <span class="hero__desc">Plataforma de monitoramento de obras públicas municipais.</span>
+      </div>
+    </section>
+
+    <!-- Lado direito -->
+    <section class="form-side">
+      <div class="form-box">
+        <h1>Entrar na plataforma</h1>
+        <p class="form-box__sub">Acesse com suas credenciais institucionais.</p>
+
+        <form id="loginForm" novalidate>
+          <div class="field">
+            <label for="user">E-mail ou CPF</label>
+            <input type="text" id="user" name="user" placeholder="Digite seu e-mail ou CPF" autocomplete="username" />
+            <small class="field__error" id="userError"></small>
+          </div>
+
+          <div class="field">
+            <label for="password">Senha</label>
+            <div class="input-icon">
+              <input type="password" id="password" name="password" placeholder="Digite sua senha" autocomplete="current-password" />
+              <button type="button" id="togglePassword" class="input-icon__btn" aria-label="Mostrar senha">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z" />
+                  <circle cx="12" cy="12" r="3" />
+                </svg>
+              </button>
+            </div>
+            <small class="field__error" id="passwordError"></small>
+          </div>
+
+          <div class="options">
+            <label class="check">
+              <input type="checkbox" id="remember" />
+              <span class="check__box"></span>
+              Manter conectado
+            </label>
+            <a href="#" class="link" id="forgot">Esqueceu a senha?</a>
+          </div>
+
+          <button type="submit" class="btn btn--primary">Entrar</button>
+        </form>
+
+        <div class="divider"><span></span></div>
+        <p class="citizen__label">Acesso para cidadãos</p>
+
+        <button type="button" class="btn btn--outline" id="citizenBtn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z" />
+            <circle cx="12" cy="12" r="3" />
+          </svg>
+          Consultar obras como cidadão
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/api.js"></script>
+  <script src="js/login.js"></script>
+</body>
+</html>

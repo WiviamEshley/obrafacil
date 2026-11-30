@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <title>ObraFácil | Consulta pública de obras</title>
+  <meta name="description" content="Consulte de forma simples e transparente as obras públicas do seu município." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/consulta-publica.css" />
+</head>
+<body>
+  <header class="top" id="inicio">
+    <div class="wrap">
+      <nav class="nav">
+        <a href="#inicio" class="nav__brand">
+          <span class="nav__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20a1 1 0 0 0 1 1h4v-6h4v6h4a1 1 0 0 0 1-1V9.5"/></svg>
+          </span>
+          <span class="nav__name">ObraFácil</span>
+        </a>
+        <div class="nav__links">
+          <a href="#inicio">Início</a>
+          <a href="#sobre">Sobre</a>
+          <a href="#transparencia">Transparência</a>
+          <!-- Leva ao LOGIN. (Se o gestor já estiver logado, o JS envia direto ao dashboard.) -->
+          <a href="index.html" class="nav__cta" id="gestorBtn">Área do gestor</a>
+        </div>
+      </nav>
+
+      <section class="hero">
+        <h1>Consulte as obras públicas do seu município</h1>
+        <p>Tenha acesso simples e transparente às informações sobre a execução das obras.</p>
+
+        <form class="search" id="searchForm" role="search">
+          <div class="search__field">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <input type="search" id="q" placeholder="Digite o nome da obra, bairro, município..." aria-label="Buscar obra" />
+          </div>
+          <button type="submit">Pesquisar</button>
+        </form>
+      </section>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="filters">
+      <span>Filtrar por:</span>
+      <select id="fMunicipio" aria-label="Município"><option value="">Município</option></select>
+      <select id="fStatus" aria-label="Status">
+        <option value="">Status</option>
+        <option value="andamento">Em andamento</option>
+        <option value="atrasada">Atrasada</option>
+        <option value="concluida">Concluída</option>
+        <option value="planejada">Planejada</option>
+      </select>
+      <select id="fCategoria" aria-label="Categoria"><option value="">Categoria</option></select>
+      <button type="button" id="clearBtn" hidden>Limpar filtros</button>
+    </div>
+
+    <section class="block" id="destaquesBlock">
+      <h2>Obras em destaque</h2>
+      <div class="grid" id="destaques"></div>
+    </section>
+
+    <section class="block">
+      <h2 id="todasTitulo">Todas as obras</h2>
+      <div class="grid" id="todas"></div>
+    </section>
+  </main>
+
+  <footer class="info">
+    <div class="wrap">
+      <div class="info__grid">
+        <section id="sobre">
+          <h2>Sobre</h2>
+          <p>O ObraFácil reúne as informações das obras públicas municipais em um só lugar, para que qualquer pessoa possa acompanhar o que está sendo feito, onde e com quais recursos.</p>
+        </section>
+        <section id="transparencia">
+          <h2>Transparência</h2>
+          <p>Os dados exibidos aqui são públicos e atualizados pela gestão municipal: andamento físico, prazos, orçamento previsto e valor já executado de cada obra.</p>
+        </section>
+      </div>
+      <p class="info__copy">© 2026 ObraFácil — Gestão Pública</p>
+    </div>
+  </footer>
+
+  <!-- Detalhes da obra (abre ao clicar em "Ver detalhes") -->
+  <dialog id="modal" aria-labelledby="modalTitle"></dialog>
+
+  <script src="js/api.js"></script>
+  <script src="js/consulta-publica.js"></script>
+</body>
+</html>
