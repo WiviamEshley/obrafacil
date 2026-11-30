@@ -1,0 +1,65 @@
+:root {
+  --navy: #143a64;
+  --blue: #1a76d8;
+  --text: #1f2a37;
+  --muted: #5f7385;
+  --border: #dde5ee;
+  --bg: #f5f7fb;
+  --green: #1fa843;
+  --red: #e03a3a;
+  --orange: #f5a83a;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { height: 100%; }
+body { font-family: "Plus Jakarta Sans", system-ui, sans-serif; color: var(--text); background: var(--bg); }
+
+.app { display: grid; grid-template-columns: 224px 1fr; min-height: 100vh; }
+
+.sidebar {
+  position: sticky; top: 0; height: 100vh;
+  display: flex; flex-direction: column;
+  padding: 18px 16px;
+  color: #fff;
+  background: linear-gradient(180deg, #14375e 0%, #1a5183 55%, #2272b8 100%);
+}
+
+.brand { display: flex; align-items: center; gap: 10px; margin-bottom: 36px; }
+.brand__icon { width: 38px; height: 38px; display: grid; place-items: center; background: var(--blue); border-radius: 10px; }
+.brand__icon svg { width: 22px; height: 22px; }
+.brand__name { font-size: 16px; font-weight: 800; line-height: 1.1; }
+.brand__tag { font-size: 9px; font-weight: 600; letter-spacing: .5px; color: #9ec8ea; text-transform: uppercase; }
+
+.nav { display: flex; flex-direction: column; gap: 6px; }
+.nav a {
+  display: flex; align-items: center; gap: 12px;
+  padding: 11px 10px;
+  font-size: 15px; font-weight: 700;
+  color: #cfe3f5; text-decoration: none;
+  border-radius: 10px;
+  transition: background .2s, color .2s;
+}
+.nav a svg { width: 24px; height: 24px; flex-shrink: 0; }
+.nav a:hover { background: rgba(255,255,255,.08); color: #fff; }
+.nav a.active { background: rgba(255,255,255,.14); color: #fff; }
+
+.user { margin-top: auto; display: flex; align-items: center; gap: 10px; }
+.user__avatar { width: 34px; height: 34px; border-radius: 50%; background: #1a76d8; flex-shrink: 0; }
+.user__info { display: flex; flex-direction: column; min-width: 0; }
+.user__name { font-size: 13px; font-weight: 700; white-space: nowrap; }
+.user__role { font-size: 10px; font-weight: 600; color: #9ec8ea; }
+.user__logout { margin-left: auto; display: grid; place-items: center; color: #cfe3f5; background: none; border: 0; cursor: pointer; }
+.user__logout:hover { color: #fff; }
+.user__logout svg { width: 20px; height: 20px; }
+
+.content { padding: 28px 24px 40px; max-width: 1200px; width: 100%; }
+
+@media (max-width: 900px) {
+  .app { grid-template-columns: 68px 1fr; }
+  .sidebar { padding: 14px 10px; }
+  .brand div:last-child, .nav a span, .user__info { display: none; }
+  .brand { justify-content: center; }
+  .nav a { justify-content: center; }
+  .user { flex-direction: column; gap: 12px; margin-left: 0; }
+  .user__logout { margin-left: 0; }
+}
