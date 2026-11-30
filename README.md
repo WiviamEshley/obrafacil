@@ -79,43 +79,43 @@ Confira algumas das principais telas e funcionalidades desenvolvidas no ObraFác
 ### 🔐 Login
 
 <p align="center">
-  <img src="docs/prints/login.png" alt="Tela de Login" width="800">
+  <img src="obrafacil/docs/prints/login.png" alt="Tela de Login" width="800">
 </p>
 
 ### 📊 Dashboard
 
 <p align="center">
-  <img src="obrafacil/docs/prints/cadastro.png" alt="Dashboard do sistema" width="800">
+  <img src="obrafacil/docs/prints/dashboard.png" alt="Dashboard do sistema" width="800">
 </p>
 
 ### 🏗️ Gerenciamento de Obras
 
 <p align="center">
-  <img src="docs/prints/obras.png" alt="Listagem de Obras" width="800">
+  <img src="obrafacil/docs/prints/obras.png" alt="Listagem de Obras" width="800">
 </p>
 
 ### 📝 Cadastro de Obra
 
 <p align="center">
-  <img src="docs/prints/cadastro.png" alt="Cadastro de Obra" width="800">
+  <img src="obrafacil/docs/prints/cadastro.png" alt="Cadastro de Obra" width="800">
 </p>
 
 ### 🔎 Detalhes da Obra
 
 <p align="center">
-  <img src="docs/prints/detalhes.png" alt="Detalhes da Obra" width="800">
+  <img src="obrafacil/docs/prints/detalhes.png" alt="Detalhes da Obra" width="800">
 </p>
 
 ### 📑 Relatórios
 
 <p align="center">
-  <img src="docs/prints/relatorios.png" alt="Relatórios do Sistema" width="800">
+  <img src="obrafacil/docs/prints/relatorios.png" alt="Relatórios do Sistema" width="800">
 </p>
 
 ### 🌐 Consulta Pública
 
 <p align="center">
-  <img src="docs/prints/consulta.png" alt="Consulta Pública de Obras" width="800">
+  <img src="obrafacil/docs/prints/consulta.png" alt="Consulta Pública de Obras" width="800">
 </p>
 ---
 
