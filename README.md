@@ -139,7 +139,8 @@ Confira algumas das principais telas e funcionalidades desenvolvidas no ObraFác
 
 ```bash
 git clone https://github.com/WiviamEshley/obrafacil.git
-cd NOME-DO-REPOSITORIO
+dentro do terminal do vs code, digite:
+cd obrafacil
 npm install
 npm start
 ```
