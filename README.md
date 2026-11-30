@@ -74,21 +74,49 @@ Aumentar a **transparência** e facilitar a **gestão** da execução de obras p
 
 ---
 
-## 🖼️ Telas
+## 🖼️ Telas do Sistema
 
-> Adicione as capturas de tela na pasta `docs/prints/` com os nomes abaixo.
+A seguir, estão algumas capturas de tela das principais funcionalidades desenvolvidas no ObraFácil.
 
-| Login | Dashboard | Obras |
-|---|---|---|
-| ![Login](docs/prints/login.png) | ![Dashboard](docs/prints/dashboard.png) | ![Obras](docs/prints/obras.png) |
+### 🔐 Login
 
-| Cadastro de obra | Detalhes da obra | Relatórios |
-|---|---|---|
-| ![Cadastro](docs/prints/cadastro.png) | ![Detalhes](docs/prints/detalhes.png) | ![Relatórios](docs/prints/relatorios.png) |
+<p align="center">
+  <img src="docs/prints/login.png" width="700" alt="Tela de Login do ObraFácil">
+</p>
 
-| Consulta pública |
-|---|
-| ![Consulta pública](docs/prints/consulta.png) |
+### 📊 Dashboard, Obras e Cadastro
+
+<table>
+  <tr>
+    <td align="center"><strong>Dashboard</strong></td>
+    <td align="center"><strong>Obras</strong></td>
+    <td align="center"><strong>Cadastro de obra</strong></td>
+  </tr>
+  <tr>
+    <td><img src="docs/prints/dashboard.png" width="300" alt="Dashboard"></td>
+    <td><img src="docs/prints/obras.png" width="300" alt="Obras"></td>
+    <td><img src="docs/prints/cadastro.png" width="300" alt="Cadastro de obra"></td>
+  </tr>
+</table>
+
+### 📋 Detalhes e Relatórios
+
+<table>
+  <tr>
+    <td align="center"><strong>Detalhes da obra</strong></td>
+    <td align="center"><strong>Relatórios</strong></td>
+  </tr>
+  <tr>
+    <td><img src="docs/prints/detalhes.png" width="400" alt="Detalhes da obra"></td>
+    <td><img src="docs/prints/relatorios.png" width="400" alt="Relatórios"></td>
+  </tr>
+</table>
+
+### 🌐 Consulta Pública
+
+<p align="center">
+  <img src="docs/prints/consulta.png" width="700" alt="Consulta pública de obras">
+</p>
 
 ---
 
