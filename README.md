@@ -85,7 +85,7 @@ Confira algumas das principais telas e funcionalidades desenvolvidas no ObraFác
 ### 📊 Dashboard
 
 <p align="center">
-  <img src="docs/prints/dashboard.png" alt="Dashboard do sistema" width="800">
+  <img src="obrafacil/docs/prints/cadastro.png" alt="Dashboard do sistema" width="800">
 </p>
 
 ### 🏗️ Gerenciamento de Obras
