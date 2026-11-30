@@ -17,17 +17,15 @@
 |---|---|
 | **Instituição** | Centro Universitário Maurício de Nassau (UniNassau) |
 | **Curso** | Análise e Desenvolvimento de Sistemas |
-| **Disciplina** | _[nome da disciplina]_ |
-| **Professor(a)** | _[nome do professor]_ |
-| **Período / Semestre** | _[ex.: 2026.2]_ |
+| **Período / Semestre** | 2026.2 |
 
 ## 👥 Equipe
 
-| Nome | Matrícula | Responsabilidade |
-|---|---|---|
-| _[Nome completo]_ | _[matrícula]_ | _[ex.: design, front-end...]_ |
-| _[Nome completo]_ | _[matrícula]_ | _[...]_ |
-| _[Nome completo]_ | _[matrícula]_ | _[...]_ |
+| Nome | Matrícula | 
+|---|---| 
+| Wíviam Eshley | 01751563 | 
+| _[Nome completo]_ | _[matrícula]_ | 
+| _[Nome completo]_ | _[matrícula]_ | 
 
 ---
 
@@ -76,48 +74,49 @@ Aumentar a **transparência** e facilitar a **gestão** da execução de obras p
 
 ## 🖼️ Telas do Sistema
 
-A seguir, estão algumas capturas de tela das principais funcionalidades desenvolvidas no ObraFácil.
+Confira algumas das principais telas e funcionalidades desenvolvidas no ObraFácil.
 
 ### 🔐 Login
 
 <p align="center">
-  <img src="docs/prints/login.png" width="700" alt="Tela de Login do ObraFácil">
+  <img src="docs/prints/login.png" alt="Tela de Login" width="800">
 </p>
 
-### 📊 Dashboard, Obras e Cadastro
+### 📊 Dashboard
 
-<table>
-  <tr>
-    <td align="center"><strong>Dashboard</strong></td>
-    <td align="center"><strong>Obras</strong></td>
-    <td align="center"><strong>Cadastro de obra</strong></td>
-  </tr>
-  <tr>
-    <td><img src="docs/prints/dashboard.png" width="300" alt="Dashboard"></td>
-    <td><img src="docs/prints/obras.png" width="300" alt="Obras"></td>
-    <td><img src="docs/prints/cadastro.png" width="300" alt="Cadastro de obra"></td>
-  </tr>
-</table>
+<p align="center">
+  <img src="docs/prints/dashboard.png" alt="Dashboard do sistema" width="800">
+</p>
 
-### 📋 Detalhes e Relatórios
+### 🏗️ Gerenciamento de Obras
 
-<table>
-  <tr>
-    <td align="center"><strong>Detalhes da obra</strong></td>
-    <td align="center"><strong>Relatórios</strong></td>
-  </tr>
-  <tr>
-    <td><img src="docs/prints/detalhes.png" width="400" alt="Detalhes da obra"></td>
-    <td><img src="docs/prints/relatorios.png" width="400" alt="Relatórios"></td>
-  </tr>
-</table>
+<p align="center">
+  <img src="docs/prints/obras.png" alt="Listagem de Obras" width="800">
+</p>
+
+### 📝 Cadastro de Obra
+
+<p align="center">
+  <img src="docs/prints/cadastro.png" alt="Cadastro de Obra" width="800">
+</p>
+
+### 🔎 Detalhes da Obra
+
+<p align="center">
+  <img src="docs/prints/detalhes.png" alt="Detalhes da Obra" width="800">
+</p>
+
+### 📑 Relatórios
+
+<p align="center">
+  <img src="docs/prints/relatorios.png" alt="Relatórios do Sistema" width="800">
+</p>
 
 ### 🌐 Consulta Pública
 
 <p align="center">
-  <img src="docs/prints/consulta.png" width="700" alt="Consulta pública de obras">
+  <img src="docs/prints/consulta.png" alt="Consulta Pública de Obras" width="800">
 </p>
-
 ---
 
 ## 🛠️ Tecnologias
