@@ -26,7 +26,7 @@
 | Wíviam Eshley | 01751563 | 
 | Anna Luiza | 01747584 | 
 | João Vitor Rodrigues da Silva | 01747616 | 
-| _[Nome completo]_ | _[matrícula]_ | 
+| _[Kledson Tenório dos Santos]_ | _[01750385]_ | 
 | _[Nome completo]_ | _[matrícula]_ | 
 | _[Nome completo]_ | _[matrícula]_ | 
 
