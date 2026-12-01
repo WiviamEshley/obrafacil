@@ -23,8 +23,8 @@
 
 | Nome | Matrícula | 
 |---|---| 
-| Wíviam Eshley | 01751563 | 
-| Anna Luiza | 01747584 | 
+| Wíviam Eshley Anacleto da Silva| 01751563 | 
+| Anna Luiza Sobral | 01747584 | 
 | João Vitor Rodrigues da Silva | 01747616 | 
 | _Kledson Tenório dos Santos_ | _01750385_ | 
 | Maria Clara Matos Duarte | 01747494| 
