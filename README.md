@@ -27,7 +27,7 @@
 | Anna Luiza | 01747584 | 
 | João Vitor Rodrigues da Silva | 01747616 | 
 | _Kledson Tenório dos Santos_ | _01750385_ | 
-| _[Nome completo]_ | _[matrícula]_ | 
+| Maria Clara Matos Duarte | 01747494| 
 | _[Nome completo]_ | _[matrícula]_ | 
 
 ---
