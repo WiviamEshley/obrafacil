@@ -28,7 +28,7 @@
 | João Vitor Rodrigues da Silva | 01747616 | 
 | _Kledson Tenório dos Santos_ | _01750385_ | 
 | Maria Clara Matos Duarte | 01747494| 
-| _[Nome completo]_ | _[matrícula]_ | 
+| Alex Johny Santos da Silva_ | 01124089 | 
 
 ---
 
